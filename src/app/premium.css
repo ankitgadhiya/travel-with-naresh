@@ -552,18 +552,20 @@ h3 { font-size: clamp(1.45rem, 2.2vw, 2rem); }
 .world-map-countries { position: absolute; z-index: 1; inset: 1.5% 2.5%; }
 .world-map-countries > div, .world-map-countries svg { width: 100% !important; height: 100% !important; }
 .world-map-countries text { display: none; }
+.world-map-countries path:focus-visible { outline: none; filter: drop-shadow(0 0 5px white); }
 .world-map-grid { position: absolute; inset: 0; opacity: .14; background-image: linear-gradient(rgba(255,255,255,.25) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.25) 1px, transparent 1px); background-size: 10% 20%; }
-.map-pin { position: absolute; z-index: 2; transform: translate(-50%, -50%); }
-.map-pin-dot { position: absolute; top: -5px; left: -5px; width: 11px; height: 11px; border: 3px solid white; border-radius: 50%; background: var(--coral); box-shadow: 0 0 0 5px rgba(240, 100, 73, .22); }
-.map-pin-label { position: absolute; min-width: 112px; padding: 7px 9px; color: white; border: 1px solid rgba(255,255,255,.18); border-radius: 9px; background: rgba(4, 23, 38, .9); box-shadow: 0 8px 25px rgba(0,0,0,.25); backdrop-filter: blur(7px); }
-.map-pin-north .map-pin-label { bottom: 12px; left: 8px; }
-.map-pin-south .map-pin-label { top: 12px; left: 8px; }
-.map-pin-west .map-pin-label { right: 12px; bottom: 3px; }
-.map-pin-east .map-pin-label { bottom: 3px; left: 12px; }
-.map-pin-label strong, .map-pin-label span, .map-pin-label small { display: block; white-space: nowrap; }
-.map-pin-label strong { font-size: .68rem; }
-.map-pin-label span { color: var(--gold-light); font-size: .61rem; font-weight: 750; }
-.map-pin-label small { color: rgba(255,255,255,.65); font-size: .54rem; }
+.world-map-instruction { position: absolute; z-index: 3; top: 18px; left: 20px; display: inline-flex; align-items: center; gap: 8px; padding: 8px 11px; color: white; border: 1px solid rgba(255,255,255,.2); border-radius: 999px; background: rgba(4, 23, 38, .86); box-shadow: 0 8px 25px rgba(0,0,0,.2); font-size: .67rem; font-weight: 800; backdrop-filter: blur(8px); }
+.country-weather-panel { position: absolute; z-index: 3; left: 20px; bottom: 20px; width: 225px; min-height: 137px; padding: 15px 17px; color: white; border: 1px solid rgba(255,255,255,.22); border-radius: 15px; background: rgba(4, 23, 38, .92); box-shadow: 0 12px 35px rgba(0,0,0,.28); backdrop-filter: blur(9px); }
+.country-weather-panel p { margin: 0 0 2px; color: var(--gold-light); font-size: .56rem; font-weight: 850; letter-spacing: .12em; text-transform: uppercase; }
+.country-weather-panel h3 { margin: 0 0 7px; color: white; font-family: var(--font-display), Georgia, serif; font-size: 1.35rem; line-height: 1.05; }
+.country-weather-panel span { display: flex; align-items: center; gap: 6px; margin-bottom: 8px; color: rgba(255,255,255,.68); font-size: .62rem; }
+.country-weather-panel strong, .country-weather-panel small { display: block; }
+.country-weather-panel strong { color: white; font-size: .82rem; }
+.country-weather-panel small { margin-top: 2px; color: var(--gold-light); font-size: .68rem; font-weight: 750; }
+.country-weather-loading { display: flex; align-items: center; gap: 10px; min-height: 105px; color: rgba(255,255,255,.78); font-size: .68rem; font-weight: 750; }
+.country-weather-loading svg { flex: 0 0 auto; color: var(--gold-light); animation: country-weather-spin 1s linear infinite; }
+.country-weather-error { color: #ffb9aa !important; font-size: .68rem !important; font-weight: 700 !important; letter-spacing: 0 !important; line-height: 1.5; text-transform: none !important; }
+@keyframes country-weather-spin { to { transform: rotate(360deg); } }
 .world-widget-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 28px; padding: 17px 24px; color: rgba(255,255,255,.67); font-size: .69rem; }
 .world-widget-meta span, .world-widget-meta a { display: inline-flex; align-items: center; gap: 7px; color: inherit; }
 .world-widget-meta a:hover { color: white; }

@@ -6,7 +6,7 @@ import news from "@/data/travel-news.json";
 
 export const metadata: Metadata = {
   title: "Travel News, World Time & Weather",
-  description: "Daily travel and tourism headlines plus live local time and weather across popular international destinations.",
+  description: "Daily travel and tourism headlines plus selectable live local time and weather for countries around the world.",
   alternates: { canonical: "/travel-updates" },
 };
 
@@ -23,7 +23,7 @@ export default function TravelUpdatesPage() {
           <div className="section-heading centered-wide">
             <p className="eyebrow">Live destination view</p>
             <h2>What time is it—and what is the weather like?</h2>
-            <p>Use this at-a-glance world map for orientation, then confirm detailed forecasts and local conditions before travelling.</p>
+            <p>Select any country—including India, China, Malaysia and Australia—to view its local time and current weather, then confirm detailed forecasts before travelling.</p>
           </div>
           <WorldWeatherMap />
         </div>
