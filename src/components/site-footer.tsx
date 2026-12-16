@@ -24,6 +24,8 @@ export function SiteFooter() {
           <Link href="/about">About Naresh Gadhiya</Link>
           <Link href="/travel-stories">Travel stories & gallery</Link>
           <Link href="/customer-experiences">Customer experiences</Link>
+          <Link href="/travel-updates">Travel news, time & weather</Link>
+          <Link href="/fun-facts">Travel fun facts</Link>
           <Link href="/faq">Frequently asked questions</Link>
           <Link href="/privacy">Privacy policy</Link>
           <Link href="/terms">Terms & visa disclaimer</Link>

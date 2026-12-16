@@ -3,6 +3,8 @@ name: Deploy website
 on:
   push:
     branches: [main]
+  schedule:
+    - cron: "17 2 * * *"
   workflow_dispatch:
 
 permissions:
@@ -24,6 +26,8 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      - name: Refresh travel news
+        run: node scripts/update-travel-news.mjs
       - name: Exclude server-only CMS from static preview
         run: rm -rf src/app/admin
       - run: npm run build

@@ -5,6 +5,7 @@ import {
   BadgeCheck,
   CalendarCheck2,
   Camera,
+  Clock3,
   Compass,
   FileCheck2,
   FileText,
@@ -14,6 +15,7 @@ import {
   Map,
   MessageSquareQuote,
   MessageCircle,
+  Newspaper,
   PlaneTakeoff,
   Route,
   ShieldCheck,
@@ -97,6 +99,7 @@ export default function Home() {
             <p className="eyebrow">Visa consultancy spotlight</p>
             <h2>Prepare every detail before you apply.</h2>
             <ul>
+              <li><CalendarCheck2 size={18} /> Special focus on USA & Canada visitor visas</li>
               <li><FileCheck2 size={18} /> Personalized document checklist</li>
               <li><ShieldCheck size={18} /> Application and supporting-document review</li>
               <li><MessageCircle size={18} /> Interview guidance where applicable</li>
@@ -135,6 +138,7 @@ export default function Home() {
               <h3>End-to-End<br />Visa Consultancy</h3>
               <p>Clear, careful support from your initial consultation and documentation checklist through application readiness.</p>
               <ul>
+                <li>USA & Canada visitor-visa specialization</li>
                 <li>Personalized document guidance</li>
                 <li>Application preparation support</li>
                 <li>Pre-submission review</li>
@@ -240,6 +244,22 @@ export default function Home() {
           </div>
           <div className="network-note"><Globe2 /><div><strong>Worldwide connections, with thoughtful meal support.</strong><p>Naresh Gadhiya can draw on a broad international network developed over decades. Indian and Jain meal planning, including destination kitchen or chef coordination, may be arranged in select popular destinations subject to availability and local supplier confirmation.</p></div></div>
           <div className="center-link"><Link href="/why-travel-with-naresh">Why travel with Naresh Gadhiya <ArrowRight size={17} /></Link></div>
+        </div>
+      </section>
+
+      <section className="section travel-intelligence-home">
+        <div className="shell travel-intelligence-grid">
+          <div>
+            <p className="eyebrow">Plan with current context</p>
+            <h2>Travel news, world time and live weather.</h2>
+            <p>Check daily travel-and-tourism headlines, then explore current local time and weather across popular international destinations on an interactive world map.</p>
+            <Link className="button button-navy" href="/travel-updates">Open live travel updates <ArrowRight size={18} /></Link>
+          </div>
+          <div className="intelligence-cards">
+            <article><Newspaper /><span>Daily refresh</span><strong>Industry headlines</strong></article>
+            <article><Clock3 /><span>Live by destination</span><strong>World time & weather</strong></article>
+            <article><Compass /><span>Learn something new</span><strong><Link href="/fun-facts">Travel fun facts</Link></strong></article>
+          </div>
         </div>
       </section>
 

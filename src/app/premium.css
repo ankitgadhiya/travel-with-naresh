@@ -534,6 +534,56 @@ h3 { font-size: clamp(1.45rem, 2.2vw, 2rem); }
 .story-information-grid p { margin-top: 12px; color: var(--muted); font-size: .86rem; }
 .story-information-grid a { display: inline-flex; align-items: center; gap: 7px; margin-top: 18px; color: var(--ocean-deep); font-size: .75rem; font-weight: 800; }
 
+/* Live travel intelligence */
+.travel-intelligence-home { color: white; background: var(--navy); }
+.travel-intelligence-grid { display: grid; grid-template-columns: 1.05fr .95fr; align-items: center; gap: clamp(45px, 8vw, 110px); }
+.travel-intelligence-grid h2 { color: white; }
+.travel-intelligence-grid > div:first-child > p:not(.eyebrow) { max-width: 650px; margin: 22px 0 30px; color: rgba(255, 255, 255, .72); }
+.travel-intelligence-grid .eyebrow { color: var(--gold-light); }
+.travel-intelligence-grid .button { color: white; border-color: var(--coral); background: var(--coral); }
+.intelligence-cards { display: grid; gap: 14px; }
+.intelligence-cards article { display: grid; grid-template-columns: 48px 1fr; gap: 2px 17px; padding: 21px 24px; border: 1px solid rgba(255, 255, 255, .14); border-radius: 17px; background: rgba(255, 255, 255, .07); }
+.intelligence-cards svg { grid-row: 1 / span 2; align-self: center; width: 30px; height: 30px; color: var(--gold-light); }
+.intelligence-cards span { color: rgba(255, 255, 255, .55); font-size: .65rem; font-weight: 750; letter-spacing: .06em; text-transform: uppercase; }
+.intelligence-cards strong, .intelligence-cards a { color: white; font-family: var(--font-display), Georgia, serif; font-size: 1.35rem; }
+.visa-speciality-card > svg { width: 34px; height: 34px; margin-bottom: 18px; color: var(--coral); }
+.world-widget { overflow: hidden; border-radius: 24px; background: #071f34; box-shadow: var(--shadow); }
+.world-map { position: relative; aspect-ratio: 2 / 1; overflow: hidden; background: radial-gradient(circle at 50% 40%, rgba(8, 126, 139, .25), transparent 44%), linear-gradient(160deg, #08283f, #041726); }
+.world-map-shape { position: absolute; inset: 5%; width: 90%; height: 90%; fill: rgba(237, 247, 246, .2); stroke: rgba(255, 255, 255, .17); stroke-width: 2; }
+.world-map-grid { position: absolute; inset: 0; opacity: .14; background-image: linear-gradient(rgba(255,255,255,.25) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.25) 1px, transparent 1px); background-size: 10% 20%; }
+.map-pin { position: absolute; z-index: 2; transform: translate(-50%, -50%); }
+.map-pin-dot { position: absolute; top: -5px; left: -5px; width: 11px; height: 11px; border: 3px solid white; border-radius: 50%; background: var(--coral); box-shadow: 0 0 0 5px rgba(240, 100, 73, .22); }
+.map-pin-label { position: absolute; min-width: 112px; padding: 7px 9px; color: white; border: 1px solid rgba(255,255,255,.18); border-radius: 9px; background: rgba(4, 23, 38, .9); box-shadow: 0 8px 25px rgba(0,0,0,.25); backdrop-filter: blur(7px); }
+.map-pin-north .map-pin-label { bottom: 12px; left: 8px; }
+.map-pin-south .map-pin-label { top: 12px; left: 8px; }
+.map-pin-west .map-pin-label { right: 12px; bottom: 3px; }
+.map-pin-label strong, .map-pin-label span, .map-pin-label small { display: block; white-space: nowrap; }
+.map-pin-label strong { font-size: .68rem; }
+.map-pin-label span { color: var(--gold-light); font-size: .61rem; font-weight: 750; }
+.map-pin-label small { color: rgba(255,255,255,.65); font-size: .54rem; }
+.world-widget-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 28px; padding: 17px 24px; color: rgba(255,255,255,.67); font-size: .69rem; }
+.world-widget-meta span, .world-widget-meta a { display: inline-flex; align-items: center; gap: 7px; color: inherit; }
+.world-widget-meta a:hover { color: white; }
+.world-widget-meta svg { color: var(--gold-light); }
+.world-widget-meta strong { color: #ffb9aa; font-size: .68rem; }
+.map-swipe-hint { display: none !important; color: var(--gold-light); }
+.news-heading { display: flex; align-items: end; justify-content: space-between; gap: 30px; }
+.news-heading > span { flex: 0 0 auto; margin-bottom: 52px; color: var(--muted); font-size: .72rem; }
+.news-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.news-card { display: flex; min-height: 285px; flex-direction: column; padding: 28px; border: 1px solid var(--line); border-radius: 18px; background: white; box-shadow: var(--shadow-soft); }
+.news-card > svg { color: var(--coral); }
+.news-card > p { margin-top: 25px; color: var(--gold); font-size: .64rem; font-weight: 800; letter-spacing: .035em; text-transform: uppercase; }
+.news-card h3 { margin-top: 12px; font-size: 1.42rem; line-height: 1.18; }
+.news-card a { display: inline-flex; align-items: center; gap: 7px; margin-top: auto; padding-top: 24px; color: var(--ocean-deep); font-size: .72rem; font-weight: 800; }
+.news-disclaimer { margin-top: 28px; color: var(--muted); font-size: .72rem; }
+.facts-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.fact-card { position: relative; min-height: 365px; padding: 31px; border: 1px solid var(--line); border-radius: 20px; background: white; box-shadow: var(--shadow-soft); }
+.fact-card > span { position: absolute; top: 24px; right: 26px; color: rgba(10,39,64,.12); font-family: var(--font-display), Georgia, serif; font-size: 2.8rem; font-weight: 800; }
+.fact-card > svg { width: 34px; height: 34px; color: var(--coral); }
+.fact-card h2 { margin-top: 46px; font-size: 1.75rem; }
+.fact-card p { margin-top: 16px; color: var(--muted); font-size: .84rem; }
+.fact-card a { position: absolute; bottom: 28px; display: inline-flex; align-items: center; gap: 6px; color: var(--ocean-deep); font-size: .71rem; font-weight: 800; }
+
 /* Footer and contact dock */
 .site-footer { padding-top: 90px; background: #061d31; }
 .site-footer h2 { font-size: clamp(2.4rem, 4vw, 4rem); }
@@ -574,6 +624,7 @@ h3 { font-size: clamp(1.45rem, 2.2vw, 2rem); }
   .hero-founder { grid-row: 1 / 3; }
   .hero-visa-card { width: 100%; max-width: none; grid-column: 2; margin-left: 0; }
   .destination-3, .destination-4, .destination-5, .destination-6 { grid-column: span 6; }
+  .news-grid, .facts-grid { grid-template-columns: repeat(2, 1fr); }
 }
 
 @media (max-width: 900px) {
@@ -599,7 +650,7 @@ h3 { font-size: clamp(1.45rem, 2.2vw, 2rem); }
   .hero-actions, .hero-assurance, .hero-explore-links { justify-content: center; }
   .hero-visa-card { width: 100%; max-width: 560px; grid-column: auto; margin-inline: auto; }
   .hero-scroll { display: none; }
-  .service-showcase, .about-home-grid, .enquiry-layout { grid-template-columns: 1fr; }
+  .service-showcase, .about-home-grid, .enquiry-layout, .travel-intelligence-grid { grid-template-columns: 1fr; }
   .visa-link-layout { grid-template-columns: 1fr; }
   .about-home-copy { max-width: 720px; }
   .enquiry-intro { position: static; text-align: center; }
@@ -645,6 +696,13 @@ h3 { font-size: clamp(1.45rem, 2.2vw, 2rem); }
   .network-note { padding: 21px; }
   .benefit { min-height: 0; }
   .page-hero { padding: 84px 0 72px; }
+  .world-map { min-width: 760px; }
+  .world-widget { overflow-x: auto; }
+  .world-widget-meta { position: sticky; left: 0; width: min(100vw - 30px, 1240px); }
+  .map-swipe-hint { display: inline-flex !important; }
+  .news-heading { align-items: start; flex-direction: column; }
+  .news-heading > span { margin: -32px 0 28px; }
+  .news-grid, .facts-grid { grid-template-columns: 1fr; }
   .footer-grid { grid-template-columns: 1fr; }
   .contact-dock {
     right: 0;

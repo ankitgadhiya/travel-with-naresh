@@ -26,6 +26,7 @@ export const navItems = [
   { href: "/visa-consultancy", label: "Visa Services" },
   { href: "/custom-travel-tours", label: "Custom Holidays" },
   { href: "/destinations", label: "Destinations" },
+  { href: "/travel-updates", label: "Live Travel" },
   { href: "/travel-stories", label: "Stories & Reviews" },
   { href: "/contact", label: "Contact" },
 ];
@@ -220,9 +221,19 @@ export const destinations = [
         route: ["Hanoi", "Ha Long Bay", "Da Nang", "Hoi An", "Ho Chi Minh City", "Siem Reap"],
       },
       {
+        title: "Best of Vietnam: North to South",
+        duration: "10 days",
+        route: ["Hanoi", "Ninh Binh", "Ha Long Bay", "Da Nang", "Hoi An", "Ho Chi Minh City", "Mekong Delta"],
+      },
+      {
         title: "Singapore & Bali Escape",
         duration: "8 days",
         route: ["Singapore", "Ubud", "Central Bali", "Nusa Dua", "Uluwatu"],
+      },
+      {
+        title: "Bali Culture, Nature & Coast",
+        duration: "7 days",
+        route: ["Ubud", "Tegallalang", "Mount Batur region", "Tanah Lot", "Nusa Penida", "Nusa Dua", "Uluwatu"],
       },
     ],
     visaLinks: [
@@ -318,6 +329,12 @@ export const faqs = [
     question: "Can you guarantee that my visa will be approved?",
     answer:
       "No consultant can guarantee a visa. Decisions are made solely by the respective embassy, consulate or immigration authority. Naresh Gadhiya provides professional guidance, documentation review and application support.",
+  },
+  {
+    category: "Visa consultancy",
+    question: "Do you specialize in USA and Canada visitor visas?",
+    answer:
+      "Yes. USA and Canada visitor-visa preparation receives special focus, including profile-led document guidance, application review, appointment-process guidance and interview preparation where applicable. Appointment slots are controlled only by official systems, and visa decisions remain solely with the responsible government authority.",
   },
   {
     category: "Holiday planning",

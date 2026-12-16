@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ClipboardCheck, ExternalLink, FileSearch, MessagesSquare, ShieldCheck } from "lucide-react";
+import { CalendarSearch, ClipboardCheck, ExternalLink, FileSearch, MessagesSquare, ShieldCheck } from "lucide-react";
 import { EnquiryForm } from "@/components/enquiry-form";
 import { PageHero } from "@/components/page-hero";
 import { visaInformationLinks, whatsappMessages, whatsappUrl } from "@/lib/site";
@@ -33,8 +33,8 @@ export default function VisaPage() {
       </section>
       <section className="section section-soft">
         <div className="shell split">
-          <div><p className="eyebrow gold">Destination guidance</p><h2>Support for major international destinations.</h2></div>
-          <div><ul className="check-list"><li>USA and Canada</li><li>UK and Schengen / Europe</li><li>Australia and New Zealand</li><li>Middle East and other international destinations</li></ul><div className="button-row"><a className="button button-navy" href={whatsappUrl(whatsappMessages.visa)} target="_blank" rel="noreferrer">Get visa assistance</a><Link className="button button-outline" href="/faq">Read visa FAQs</Link></div></div>
+          <div><p className="eyebrow gold">USA & Canada specialization</p><h2>Focused visitor-visa preparation and appointment guidance.</h2><p className="support-copy">Naresh Gadhiya provides profile-led support for USA and Canada visitor visas: careful documentation strategy, application review, interview preparation where applicable and guidance for monitoring official appointment availability.</p><div className="notice"><strong>Important:</strong> Appointment inventory is controlled only by official systems. No consultant can create unavailable dates or guarantee an appointment or approval.</div></div>
+          <div className="card visa-speciality-card"><CalendarSearch /><h3>Support may include</h3><ul className="check-list"><li>USA visitor-visa form and interview readiness</li><li>Canada visitor-visa documentation review</li><li>Official appointment-process and availability guidance</li><li>Travel-purpose and financial-document consistency checks</li><li>Previous-refusal review where appropriate</li></ul><div className="button-row"><a className="button button-navy" href={whatsappUrl("Hello Mr. Gadhiya, I need specialist guidance for a USA or Canada visitor visa.")} target="_blank" rel="noreferrer">Discuss USA / Canada visa</a><Link className="button button-outline" href="/faq">Read visa FAQs</Link></div></div>
         </div>
       </section>
       <section className="section">
