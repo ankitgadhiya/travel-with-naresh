@@ -549,7 +549,9 @@ h3 { font-size: clamp(1.45rem, 2.2vw, 2rem); }
 .visa-speciality-card > svg { width: 34px; height: 34px; margin-bottom: 18px; color: var(--coral); }
 .world-widget { overflow: hidden; border-radius: 24px; background: #071f34; box-shadow: var(--shadow); }
 .world-map { position: relative; aspect-ratio: 2 / 1; overflow: hidden; background: radial-gradient(circle at 50% 40%, rgba(8, 126, 139, .25), transparent 44%), linear-gradient(160deg, #08283f, #041726); }
-.world-map-shape { position: absolute; inset: 5%; width: 90%; height: 90%; fill: rgba(237, 247, 246, .2); stroke: rgba(255, 255, 255, .17); stroke-width: 2; }
+.world-map-countries { position: absolute; z-index: 1; inset: 1.5% 2.5%; }
+.world-map-countries > div, .world-map-countries svg { width: 100% !important; height: 100% !important; }
+.world-map-countries text { display: none; }
 .world-map-grid { position: absolute; inset: 0; opacity: .14; background-image: linear-gradient(rgba(255,255,255,.25) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.25) 1px, transparent 1px); background-size: 10% 20%; }
 .map-pin { position: absolute; z-index: 2; transform: translate(-50%, -50%); }
 .map-pin-dot { position: absolute; top: -5px; left: -5px; width: 11px; height: 11px; border: 3px solid white; border-radius: 50%; background: var(--coral); box-shadow: 0 0 0 5px rgba(240, 100, 73, .22); }
@@ -557,6 +559,7 @@ h3 { font-size: clamp(1.45rem, 2.2vw, 2rem); }
 .map-pin-north .map-pin-label { bottom: 12px; left: 8px; }
 .map-pin-south .map-pin-label { top: 12px; left: 8px; }
 .map-pin-west .map-pin-label { right: 12px; bottom: 3px; }
+.map-pin-east .map-pin-label { bottom: 3px; left: 12px; }
 .map-pin-label strong, .map-pin-label span, .map-pin-label small { display: block; white-space: nowrap; }
 .map-pin-label strong { font-size: .68rem; }
 .map-pin-label span { color: var(--gold-light); font-size: .61rem; font-weight: 750; }
